@@ -5,94 +5,179 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Proteção de crianças e adolescentes</title>
 <meta name="description" content="Pesquisa sobre ECA, PNAE, Conselho Tutelar e PETI, com exemplos do Ceará.">
-<link rel="stylesheet" href="style.css">
-<script src="script.js" defer></script>
+<style>
+  :root{--bg:#F7F5EF;--card:#FFFDF8;--ink:#2F3A4F;--navy:#14213D;--accent:#9A4508;--soft:#F4B183;--line:#E3DDCF}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  h1,h2,h3{font-family:'Space Grotesk','Inter',Arial,sans-serif;color:var(--navy);line-height:1.2}
+  a{color:var(--accent)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header.top{position:sticky;top:0;z-index:10;background:var(--navy)}
+  header.top .wrap{display:flex;align-items:center;gap:16px;padding:10px 20px}
+  header.top nav{display:flex;gap:6px;flex-wrap:wrap}
+  header.top nav a{color:#D8DEEA;text-decoration:none;font-size:.95rem;padding:6px 12px;border-radius:999px}
+  header.top nav a:hover,header.top nav a.on{background:#fff2;color:#fff}
+  header.top .brand{margin-right:auto}
+  header.top .brand img{height:32px;width:auto;display:block}
+  /* Se a logo for escura e sumir no fundo azul, descomente a linha abaixo:
+  header.top .brand{background:#fff;padding:4px 10px;border-radius:6px} */
+  .hero{background:var(--navy);color:var(--bg);padding:80px 0 90px}
+  .hero h1{color:var(--bg);font-size:clamp(2rem,6vw,3.6rem)}
+  .hero p{color:#D8DEEA;font-size:1.15rem;margin-top:16px;max-width:640px}
+  .tag{color:var(--soft);font-weight:600;letter-spacing:.04em;margin-bottom:12px}
+  .chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+  .chips a{background:#fff1;border:1px solid #fff3;color:#fff;text-decoration:none;padding:8px 16px;border-radius:999px}
+  .chips a:hover{background:#fff3}
+  section.part{padding:64px 0;border-bottom:1px solid var(--line)}
+  section.part h2{font-size:clamp(1.6rem,4vw,2.3rem);margin-bottom:6px}
+  .sub{color:var(--accent);font-weight:600;margin-bottom:24px}
+  .lead{max-width:760px;margin-bottom:24px;font-size:1.05rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+  .card{background:var(--card);border-top:5px solid var(--accent);padding:22px 24px;border-radius:4px}
+  .card h3{font-size:1.1rem;margin-bottom:8px}
+  .card h4{font-family:'Space Grotesk',Arial,sans-serif;color:var(--accent);font-size:.9rem;margin:12px 0 2px}
+  .card h4:first-of-type{margin-top:0}
+  h3.cases{margin:40px 0 14px;font-size:1.35rem}
+  .row{background:var(--card);border-left:6px solid var(--accent);padding:18px 22px;margin-bottom:14px;border-radius:4px}
+  .row h4{font-family:'Space Grotesk',Arial,sans-serif;color:var(--navy);margin-bottom:4px}
+  .note{margin-top:16px;font-size:.95rem;background:#9A45081a;padding:12px 16px;border-radius:4px}
+  .tablewrap{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;background:var(--card);min-width:640px}
+  th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:var(--navy);color:#fff}
+  .sources ul{list-style:none}
+  .sources li{margin:6px 0}
+  .team{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 22px}
+  .team li{background:#fff1;border-left:4px solid var(--soft);padding:8px 14px;border-radius:4px;font-weight:600;color:#fff}
+  footer h2{color:#fff;font-size:1.4rem;margin-bottom:4px}
+  footer .eq{color:var(--soft);font-weight:600;opacity:1}
+  footer{background:var(--navy);color:#D8DEEA;padding:36px 0;font-size:.95rem}
+  footer p+p{margin-top:8px;opacity:.8}
+  @media (max-width:600px){.hero{padding:56px 0 64px}}
+</style>
 </head>
 <body>
 
 <header class="top"><div class="wrap">
- <img src="Senac_logo.webp" alt="Logo Senac">
+  <a href="#capa" class="brand" aria-label="Senac"><img src="/Senac_logo.svg.webp" alt="Senac"></a>
   <nav>
-    <a href="#eca">ECA</a><a href="#pnae">PNAE</a><a href="#ct">Conselho Tutelar</a>
-    <a href="#peti">PETI</a><a href="#comparacao">Comparação</a><a href="#fontes">Fontes</a>
+    <a href="#capa">Capa</a><a href="#o-que-e">O que é</a><a href="#quem-tem-direito">Quem tem direito</a>
+    <a href="#direitos">Os direitos</a><a href="#onde-buscar">Onde buscar</a>
+    <a href="#saiba-mais">Saiba mais</a>
   </nav>
 </div></header>
 
-<div class="hero"><div class="wrap">
+<!-- 1. CAPA -->
+<div class="hero part" id="capa"><div class="wrap">
   <p class="tag">Pesquisa em sala de aula</p>
   <h1>Proteção de crianças e adolescentes</h1>
-  <p>Quatro iniciativas públicas que ajudam a garantir direitos: o que são, como funcionam e que resultados já mostraram, com exemplos do Ceará.</p>
-  <div class="chips"><a href="#eca">ECA</a><a href="#pnae">PNAE</a><a href="#ct">Conselho Tutelar</a><a href="#peti">PETI</a></div>
+  <p>Tema: políticas públicas que garantem direitos. Público: crianças e adolescentes. Quatro iniciativas, com exemplos do Ceará.</p>
+  <div class="chips"><a href="#o-que-e">O que é</a><a href="#direitos">Os direitos</a><a href="#onde-buscar">Onde buscar ajuda</a></div>
 </div></div>
 
 <main class="wrap">
 
-<section class="part" id="eca">
-  <h2>ECA: Estatuto da Criança e do Adolescente</h2>
-  <p class="sub">Lei federal nº 8.069/1990</p>
+<!-- 2. O QUE É -->
+<section class="part" id="o-que-e">
+  <h2>O que é</h2>
+  <p class="sub">Quatro iniciativas públicas que se completam</p>
+  <p class="lead">A proteção de crianças e adolescentes no Brasil é feita por uma lei e por programas e órgãos que a colocam em prática. O ECA define os direitos; o PNAE, o Conselho Tutelar e o PETI ajudam a garantir que eles sejam respeitados.</p>
   <div class="grid">
-    <div class="card"><h3>1. Política e responsáveis</h3><p class="js-fill" data-k="eca1"></p></div>
-    <div class="card"><h3>2. Como é feito o repasse</h3><p class="js-fill" data-k="eca2"></p></div>
-    <div class="card"><h3>3. Direito que busca garantir</h3><p class="js-fill" data-k="eca3"></p></div>
-    <div class="card"><h3>4. Problema que quer reduzir</h3><p class="js-fill" data-k="eca4"></p></div>
+    <div class="card"><h3>ECA</h3>
+      <h4>O que é</h4><p>Estatuto da Criança e do Adolescente, Lei federal nº 8.069/1990.</p>
+      <h4>Responsáveis</h4><p>Ministério dos Direitos Humanos e da Cidadania, com o Conanda, estados, municípios e a rede de proteção (Conselho Tutelar, Justiça, escola, saúde).</p>
+      <h4>Recursos</h4><p>Não é um programa com repasse único. Os recursos vêm dos orçamentos públicos e dos Fundos dos Direitos da Criança e do Adolescente, que também recebem doações dedutíveis do Imposto de Renda.</p>
+      <h4>Problema que quer reduzir</h4><p>Violações de direitos, como violência, abandono, exploração e trabalho infantil, além da exclusão escolar.</p>
+    </div>
+    <div class="card"><h3>PNAE</h3>
+      <h4>O que é</h4><p>Programa Nacional de Alimentação Escolar, do Ministério da Educação, executado pelo FNDE.</p>
+      <h4>Responsáveis</h4><p>Estados e municípios, com os Conselhos de Alimentação Escolar (CAE) fiscalizando.</p>
+      <h4>Recursos</h4><p>O FNDE repassa recursos federais a estados e municípios, que compram os alimentos. Há exigência de compra mínima da agricultura familiar.</p>
+      <h4>Problema que quer reduzir</h4><p>Fome e insegurança alimentar entre estudantes e abandono escolar ligado a ela.</p>
+    </div>
+    <div class="card"><h3>Conselho Tutelar</h3>
+      <h4>O que é</h4><p>Órgão permanente e autônomo de cada município, previsto no ECA, com conselheiros eleitos pela comunidade (Lei nº 12.696/2012).</p>
+      <h4>Recursos</h4><p>É mantido pelo orçamento municipal. Não é um programa com repasse federal próprio.</p>
+      <h4>Problema que quer reduzir</h4><p>Violência, negligência, evasão escolar e outras violações, atendendo, aplicando medidas de proteção e acionando a rede.</p>
+    </div>
+    <div class="card"><h3>PETI</h3>
+      <h4>O que é</h4><p>Programa de Erradicação do Trabalho Infantil, criado em 1996, no SUAS.</p>
+      <h4>Responsáveis</h4><p>Ministério do Desenvolvimento e Assistência Social (MDS); estados e municípios, CRAS e CREAS, com órgãos parceiros.</p>
+      <h4>Recursos</h4><p>Cofinanciamento federal aos locais elegíveis que aderem. Municípios: R$ 3,6 mil a R$ 17 mil por mês, conforme o porte.</p>
+      <h4>Problema que quer reduzir</h4><p>Trabalho infantil e suas piores formas, como exploração sexual, trabalho nas ruas e tráfico; também o trabalho infantil digital.</p>
+    </div>
   </div>
-  <h3 class="cases">5. Casos reais de sucesso</h3>
+</section>
+
+<!-- 3. QUEM TEM DIREITO -->
+<section class="part" id="quem-tem-direito">
+  <h2>Quem tem direito</h2>
+  <p class="sub">Todas as crianças e adolescentes, sem exceção</p>
+  <div class="grid">
+    <div class="card"><h3>Criança</h3><p>Pessoa até 12 anos de idade incompletos (ECA, art. 2º).</p></div>
+    <div class="card"><h3>Adolescente</h3><p>Pessoa entre 12 e 18 anos de idade (ECA, art. 2º).</p></div>
+    <div class="card"><h3>Prioridade absoluta</h3><p>Família, comunidade, sociedade e poder público têm o dever de assegurar esses direitos com prioridade (ECA, art. 4º).</p></div>
+  </div>
+  <p class="note">Trabalho é proibido antes dos 16 anos, salvo como aprendiz a partir dos 14.</p>
+</section>
+
+<!-- 4. OS DIREITOS -->
+<section class="part" id="direitos">
+  <h2>Os direitos</h2>
+  <p class="sub">Qual lei e qual artigo garantem cada direito</p>
+  <div class="tablewrap"><table>
+    <tr><th>Direito</th><th>Lei e artigo</th><th>Iniciativa que ajuda a garantir</th></tr>
+    <tr><td>Proteção integral e prioridade absoluta</td><td>ECA, art. 4º; Constituição Federal, art. 227</td><td>ECA</td></tr>
+    <tr><td>Vida e saúde</td><td>ECA, art. 7º</td><td>ECA</td></tr>
+    <tr><td>Educação</td><td>ECA, art. 53</td><td>Conselho Tutelar, Busca Ativa Escolar</td></tr>
+    <tr><td>Alimentação adequada na escola</td><td>Constituição Federal, art. 208, VII; Lei nº 11.947/2009</td><td>PNAE</td></tr>
+    <tr><td>Proteção contra o trabalho infantil</td><td>Constituição Federal, art. 7º, XXXIII; ECA, arts. 60 a 69</td><td>PETI</td></tr>
+    <tr><td>Proteção quando os direitos são ameaçados ou violados</td><td>ECA, arts. 98, 131 e 136</td><td>Conselho Tutelar</td></tr>
+  </table></div>
+  <p class="note">Confira os números dos artigos no texto oficial antes de apresentar (links na seção Saiba mais).</p>
+</section>
+
+<!-- 5. ONDE BUSCAR -->
+<section class="part" id="onde-buscar">
+  <h2>Onde buscar</h2>
+  <p class="sub">A quem recorrer quando um direito é violado</p>
+  <div class="grid">
+    <div class="card"><h3>Conselho Tutelar</h3><p>Existe em cada município. Atende, aplica medidas de proteção e aciona a rede.</p></div>
+    <div class="card"><h3>Disque 100</h3><p>Canal nacional e gratuito para denunciar violações de direitos humanos, inclusive contra crianças e adolescentes.</p></div>
+    <div class="card"><h3>CRAS e CREAS</h3><p>Unidades da assistência social (SUAS) que atendem famílias e casos de trabalho infantil.</p></div>
+    <div class="card"><h3>Escola e unidade de saúde</h3><p>Fazem parte da rede de proteção e podem encaminhar o caso ao Conselho Tutelar.</p></div>
+  </div>
+</section>
+
+<!-- 6. SAIBA MAIS -->
+<section class="part sources" id="saiba-mais">
+  <h2>Saiba mais</h2>
+  <p class="sub">Casos reais de sucesso, comparação e fontes</p>
+
+  <h3 class="cases">ECA</h3>
   <div class="row"><h4>Mortalidade infantil</h4><p>De 63 para 14 mortes por mil nascidos vivos, desde a aprovação do ECA.</p></div>
   <div class="row"><h4>Registro de nascimento</h4><p>O sub-registro caiu de mais de 20% para 0,95%.</p></div>
   <div class="row"><h4>Ceará, 2024</h4><p>158 municípios receberam reconhecimento do Governo do Ceará e do UNICEF por avanços em políticas para crianças e adolescentes.</p></div>
-</section>
 
-<section class="part" id="pnae">
-  <h2>PNAE: Programa Nacional de Alimentação Escolar</h2>
-  <p class="sub">Ministério da Educação / FNDE</p>
-  <div class="grid">
-    <div class="card"><h3>1. Política e responsáveis</h3><p>Programa do MEC, executado pelo FNDE, com estados, municípios e Conselhos de Alimentação Escolar (CAE) fiscalizando.</p></div>
-    <div class="card"><h3>2. Como é feito o repasse</h3><p>O FNDE repassa recursos federais a estados e municípios, que compram os alimentos. Há exigência de compra mínima da agricultura familiar.</p></div>
-    <div class="card"><h3>3. Direito que busca garantir</h3><p>Alimentação adequada e saudável na escola, apoiando saúde, aprendizagem e permanência.</p></div>
-    <div class="card"><h3>4. Problema que quer reduzir</h3><p>Fome e insegurança alimentar entre estudantes e abandono escolar ligado a ela.</p></div>
-  </div>
-  <h3 class="cases">5. Casos reais de sucesso</h3>
+  <h3 class="cases">PNAE</h3>
   <div class="row"><h4>Sobral (CE), 2018</h4><p>O Conselho Municipal de Alimentação Escolar foi premiado em concurso nacional.</p></div>
   <div class="row"><h4>Ceará, 2024</h4><p>A Seduc-CE informou R$ 43,3 milhões (57,97%) empenhados em compras da agricultura familiar.</p></div>
   <div class="row"><h4>Santana do Cariri (CE), 2025</h4><p>Estudo acadêmico analisou a compra da agricultura familiar para a merenda no município.</p></div>
   <p class="note">A página da Seduc-CE não pôde ser aberta na pesquisa; o número veio de resultado de busca. Confira antes de apresentar.</p>
-</section>
 
-<section class="part" id="ct">
-  <h2>Conselho Tutelar</h2>
-  <p class="sub">Órgão municipal, previsto no ECA</p>
-  <div class="grid">
-    <div class="card"><h3>1. Política e responsáveis</h3><p>Órgão permanente e autônomo de cada município, com conselheiros eleitos pela comunidade (Lei nº 12.696/2012).</p></div>
-    <div class="card"><h3>2. Como é feito o repasse</h3><p>É mantido pelo orçamento municipal. Não é um programa com repasse federal próprio.</p></div>
-    <div class="card"><h3>3. Direito que busca garantir</h3><p>Os direitos de crianças e adolescentes ameaçados ou violados.</p></div>
-    <div class="card"><h3>4. Problema que quer reduzir</h3><p>Violência, negligência, evasão escolar e outras violações, atendendo, aplicando medidas de proteção e acionando a rede.</p></div>
-  </div>
-  <h3 class="cases">5. Casos reais de sucesso</h3>
+  <h3 class="cases">Conselho Tutelar</h3>
   <div class="row"><h4>Ceará: de volta à escola</h4><p>De 2017 a 2025, a Busca Ativa Escolar registrou 24.879 crianças e adolescentes que voltaram ou foram mantidos na escola. É resultado de toda a rede, não só do Conselho.</p></div>
   <div class="row"><h4>Caucaia (CE): trabalho conjunto</h4><p>Educação, Saúde, Desenvolvimento Social e Conselho Tutelar atuam juntos para identificar e resolver as causas das faltas.</p></div>
   <div class="row"><h4>Grajaú (MA), novembro de 2026</h4><p>O Conselho reuniu informações de vizinhos e acionou a polícia; uma menina de 4 anos foi resgatada. Caso sob investigação.</p></div>
-</section>
 
-<section class="part" id="peti">
-  <h2>PETI: Programa de Erradicação do Trabalho Infantil</h2>
-  <p class="sub">Criado em 1996, no SUAS</p>
-  <div class="grid">
-    <div class="card"><h3>1. Política e responsáveis</h3><p>Ministério do Desenvolvimento e Assistência Social (MDS), no SUAS; estados e municípios, CRAS e CREAS, com órgãos parceiros.</p></div>
-    <div class="card"><h3>2. Como é feito o repasse</h3><p>Cofinanciamento federal aos locais elegíveis que aderem. Municípios: R$ 3,6 mil a R$ 17 mil por mês, conforme o porte.</p></div>
-    <div class="card"><h3>3. Direito que busca garantir</h3><p>Proteção contra a exploração, educação, saúde, lazer, convivência familiar e desenvolvimento saudável.</p></div>
-    <div class="card"><h3>4. Problema que quer reduzir</h3><p>Trabalho infantil e suas piores formas, como exploração sexual, trabalho nas ruas e tráfico; também o trabalho infantil digital.</p></div>
-  </div>
-  <p class="note">Trabalho é proibido antes dos 16 anos, salvo como aprendiz a partir dos 14.</p>
-  <h3 class="cases">5. Casos reais de sucesso</h3>
+  <h3 class="cases">PETI</h3>
   <div class="row"><h4>Brasil, 2025: queda de 9,2%</h4><p>1.498.965 crianças e adolescentes em trabalho infantil (4,0%), a menor taxa da série histórica (MTE, com dados do IBGE).</p></div>
   <div class="row"><h4>Ceará, 2025: 24.452 casos a menos</h4><p>Segunda maior redução absoluta do país em um ano, atrás da Bahia (MTE).</p></div>
   <div class="row"><h4>Peteca (CE): o tema na sala de aula</h4><p>Programa do Ministério Público do Trabalho. Em 2021, em mais de 80% dos municípios, com cerca de 400 mil estudantes.</p></div>
   <p class="note">As quedas não provam o efeito isolado do PETI ou do Peteca.</p>
-</section>
 
-<section class="part" id="comparacao">
-  <h2>Papéis que se completam</h2>
-  <p class="sub">Comparação das quatro iniciativas</p>
+  <h3 class="cases">Papéis que se completam</h3>
   <div class="tablewrap"><table>
     <tr><th>Iniciativa</th><th>O que é</th><th>Foco</th><th>Contribuição principal</th></tr>
     <tr><td>ECA</td><td>Lei federal</td><td>Todos os direitos</td><td>Estabelece proteção integral e prioridade absoluta</td></tr>
@@ -101,10 +186,8 @@
     <tr><td>PETI</td><td>Programa do SUAS</td><td>Trabalho infantil</td><td>Identifica casos, protege crianças e apoia famílias</td></tr>
   </table></div>
   <p class="note">O ECA define os direitos; as outras três iniciativas ajudam a colocá-los em prática.</p>
-</section>
 
-<section class="part sources" id="fontes">
-  <h2>Fontes</h2>
+  <h3 class="cases">Fontes</h3>
   <p class="sub">Algumas são imprensa ou entidades, não órgãos oficiais</p>
   <div class="grid">
     <div class="card"><h3>ECA</h3><ul>
@@ -130,16 +213,30 @@
 
 </main>
 
-<footer><div class="wrap">
-  <p>Trabalho de pesquisa de: Ermeson Douglas dos Santos de Jesus · Sobral (CE), 2026</p>
-  <p>Ermeson Douglas · Sobral (CE), 2026</p>
-  <p>Natan Agabo · Sobral (CE), 2026</p>
-  <p>Lucas Pereira · Sobral (CE), 2026</p>
-  <p>Glenda Taynara · Sobral (CE), 2026</p>
-  <p>Clayrton · Sobral (CE), 2026</p>
-  <p>Resultados descritos são dados das fontes citadas; objetivos dos programas não são resultados comprovados.</p>
+<!-- 7. QUEM FEZ (no rodapé) -->
+<footer id="quem-fez"><div class="wrap">
+  <h2>Quem fez</h2>
+  <p class="eq">Equipe 1 · Sobral (CE), 2026</p>
+  
+    <p>Ermeson Douglas</p>
+    <p>Natan Agabo</p>
+    <p>Lucas Pereira</p>
+    <p>Glenda Taynara</p>
+    <p>Clayrton Santos</p>
+
+  <p>Trabalho de pesquisa em sala de aula · Resultados descritos são dados das fontes citadas; objetivos dos programas não são resultados comprovados.</p>
 </div></footer>
 
+<script>
+  // Destaca o item do menu da seção visível
+  const links = [...document.querySelectorAll('header.top nav a')];
+  const obs = new IntersectionObserver(es => {
+    es.forEach(e => { if (e.isIntersecting) {
+      links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
+    }});
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  document.querySelectorAll('#capa, section.part, footer#quem-fez').forEach(s => obs.observe(s));
+</script>
 
 </body>
 </html>
